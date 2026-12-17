@@ -8,3 +8,4 @@ title: "О сообществе"
 - [[about/join|Как вступить в SCBC]]
 - [[about/scvd|Партнёрство SCBC × VDS (экосистема SCVD)]]
 - [[about/timeline|Хронология событий]]
+- [[about/style-guide|Гайд по стилю и оформлению вики]]

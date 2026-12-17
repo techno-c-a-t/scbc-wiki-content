@@ -6,7 +6,7 @@
 
 1. Откройте эту папку как хранилище в **Obsidian** или редактируйте `.md`-файлы в любом редакторе.
 2. **Имена файлов и папок — строго латиницей (ASCII) без пробелов**, например `members/new-player.md`. Русский заголовок задаётся в шапке файла (`title: "Никнейм"`).
-3. Новых участников удобно добавлять по шаблону [`templates/member.md`](templates/member.md).
+3. Новых участников удобно добавлять по шаблону [`templates/member.md`](templates/member.md), а правила визуального оформления и callout-блоков описаны в [`about/style-guide.md`](about/style-guide.md).
 4. Все изменения в ветку `main` принимаются только через **Pull Request** и автоматически проверяются ботом `wiki-hub/verify`:
    - валидный YAML frontmatter с полем `title`;
    - отсутствие небезопасного HTML/JS (`<script>`, `<iframe>`, `javascript:`);
