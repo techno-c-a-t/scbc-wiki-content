@@ -7,7 +7,7 @@ tags:
 
 ![[assets/cards/kommuniag.jpg]]
 
-**Kommuniag (Коммуняга)** — Участник SCBC, художник.
+**Kommuniag (Коммуняга)** — Участник SCBC, тварь во плоти.
 
 > [!quote] Цитата
 > 7 раз отмерь — один х*й забудешь.
