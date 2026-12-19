@@ -18,7 +18,6 @@ title: "Участники"
 - [[members/nasoniv|Nasoniv (Дима)]]
 - [[members/rilord|RiLord]]
 - [[members/igoryanreal|Igoryanreal]]
-- [[members/mrbezdel|MrBezdel (Бэймакс)]]
 - [[members/igty|igty_]]
 - [[members/mixa-kot14|Mixa_kot14]]
 - [[members/mafi|MaFi (LiveMafi)]]
