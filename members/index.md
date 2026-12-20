@@ -44,6 +44,7 @@ title: "Участники"
 - [[members/chabrets|Чабрец]]
 - [[members/megan|Меган]]
 - [[members/kirito|Кирито]]
+- [[members/klim4ek|Klim4ek]]
 
 ## Игроки сервера (из списка способностей)
 
