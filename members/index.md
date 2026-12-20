@@ -34,7 +34,6 @@ title: "Участники"
 - [[members/aetherium-elf|AetheriumElf]]
 - [[members/dormi|Дорми (Dorm1_Mel0n0v)]]
 - [[members/zabeniks|zabeniks]]
-- [[members/klim4ek|_Klim4ek_]]
 - [[members/kto-t1ch|.kto_t1ch]]
 - [[members/dolo2ez|Dolo2ez]]
 - [[members/nikstream|Nikstream]]
